@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills 集合站 - 列表</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'sans-serif']
+          },
+          colors: {
+            primary: '#3B82F6',
+            secondary: '#60A5FA',
+            cta: '#F97316'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: "Plus Jakarta Sans", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      background: #f8fafc;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body class="text-slate-800">
+  <header class="sticky top-0 z-30">
+    <div class="glass shadow-sm">
+      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-3">
+          <div class="h-8 w-8 rounded-lg bg-primary"></div>
+          <span class="text-lg font-semibold">Skills 集合站</span>
+        </div>
+        <nav class="hidden items-center gap-6 text-sm font-medium md:flex">
+          <a class="text-slate-600 hover:text-slate-900" href="index.html">首页</a>
+          <a class="text-slate-900" href="skills.html">Skills</a>
+          <a class="text-slate-600 hover:text-slate-900" href="skills.html">热门榜单</a>
+          <a class="text-slate-600 hover:text-slate-900" href="try.html">试用</a>
+          <a class="text-slate-600 hover:text-slate-900" href="skill.html">提交</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">中文</button>
+          <button class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs text-slate-500">EN</button>
+          <button class="rounded-full bg-primary px-4 py-2 text-xs font-semibold text-white">登录</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 pb-16 pt-8 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between">
+      <div>
+        <p class="text-xs text-slate-500">Skills 列表</p>
+        <h1 class="mt-1 text-2xl font-semibold">发现热门开源技能</h1>
+      </div>
+      <div class="hidden items-center gap-2 md:flex">
+        <input class="h-10 w-64 rounded-xl border border-slate-200 bg-white px-3 text-sm" placeholder="搜索技能" />
+        <button class="h-10 rounded-xl bg-primary px-4 text-sm font-semibold text-white">搜索</button>
+      </div>
+    </div>
+
+    <div class="mt-6 grid gap-6 lg:grid-cols-[260px_1fr]">
+      <aside class="glass h-fit rounded-2xl p-4 shadow-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold">筛选条件</h2>
+          <button class="text-xs text-slate-500">重置</button>
+        </div>
+        <div class="mt-4 space-y-4 text-sm">
+          <div>
+            <p class="text-xs font-semibold text-slate-500">平台</p>
+            <div class="mt-2 space-y-2">
+              <label class="flex items-center gap-2"><input type="checkbox" /> Claude</label>
+              <label class="flex items-center gap-2"><input type="checkbox" /> Codex</label>
+              <label class="flex items-center gap-2"><input type="checkbox" /> Cursor</label>
+              <label class="flex items-center gap-2"><input type="checkbox" /> Gemini</label>
+              <label class="flex items-center gap-2"><input type="checkbox" /> Coze</label>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-slate-500">场景</p>
+            <div class="mt-2 space-y-2">
+              <label class="flex items-center gap-2"><input type="checkbox" /> 数据分析</label>
+              <label class="flex items-center gap-2"><input type="checkbox" /> 研发效率</label>
+              <label class="flex items-center gap-2"><input type="checkbox" /> 运营增长</label>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-slate-500">复杂度</p>
+            <div class="mt-2 flex flex-wrap gap-2">
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">入门</span>
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">进阶</span>
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">专家</span>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-slate-500">安全等级</p>
+            <div class="mt-2 flex flex-wrap gap-2">
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">低风险</span>
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">中风险</span>
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">高风险</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="space-y-4">
+        <div class="glass flex flex-col gap-3 rounded-2xl p-4 shadow-sm md:flex-row md:items-center md:justify-between">
+          <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+            <span>结果数：328</span>
+            <span>·</span>
+            <span>更新：今日</span>
+            <span>·</span>
+            <span>排序：热门</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">热门</button>
+            <button class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">最新</button>
+            <button class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs">活跃度</button>
+          </div>
+        </div>
+
+        <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <div class="glass rounded-2xl p-5 shadow-sm transition hover:shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-blue-50 px-2 py-1 text-xs text-blue-600">Claude</span>
+              <span class="text-xs text-slate-400">更新时间：2 天前</span>
+            </div>
+            <h3 class="mt-3 text-base font-semibold">数据洞察助手</h3>
+            <p class="mt-2 text-sm text-slate-600">自动汇总数据趋势并输出洞察要点。</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Stars 12.4k</span>
+              <button class="rounded-full bg-primary px-3 py-1 text-xs text-white">试用</button>
+            </div>
+          </div>
+          <div class="glass rounded-2xl p-5 shadow-sm transition hover:shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-indigo-50 px-2 py-1 text-xs text-indigo-600">Codex</span>
+              <span class="text-xs text-slate-400">更新时间：5 天前</span>
+            </div>
+            <h3 class="mt-3 text-base font-semibold">前端重构师</h3>
+            <p class="mt-2 text-sm text-slate-600">识别技术债并生成重构建议。</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Stars 9.8k</span>
+              <button class="rounded-full bg-primary px-3 py-1 text-xs text-white">试用</button>
+            </div>
+          </div>
+          <div class="glass rounded-2xl p-5 shadow-sm transition hover:shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-emerald-50 px-2 py-1 text-xs text-emerald-600">Gemini</span>
+              <span class="text-xs text-slate-400">更新时间：1 天前</span>
+            </div>
+            <h3 class="mt-3 text-base font-semibold">增长运营教练</h3>
+            <p class="mt-2 text-sm text-slate-600">输出营销策略与运营日历。</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Stars 6.1k</span>
+              <button class="rounded-full bg-primary px-3 py-1 text-xs text-white">试用</button>
+            </div>
+          </div>
+          <div class="glass rounded-2xl p-5 shadow-sm transition hover:shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-orange-50 px-2 py-1 text-xs text-orange-600">Coze</span>
+              <span class="text-xs text-slate-400">更新时间：3 天前</span>
+            </div>
+            <h3 class="mt-3 text-base font-semibold">销售话术生成器</h3>
+            <p class="mt-2 text-sm text-slate-600">快速生成多场景销售话术。</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Stars 4.4k</span>
+              <button class="rounded-full bg-primary px-3 py-1 text-xs text-white">试用</button>
+            </div>
+          </div>
+          <div class="glass rounded-2xl p-5 shadow-sm transition hover:shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-purple-50 px-2 py-1 text-xs text-purple-600">Cursor</span>
+              <span class="text-xs text-slate-400">更新时间：7 天前</span>
+            </div>
+            <h3 class="mt-3 text-base font-semibold">设计评审器</h3>
+            <p class="mt-2 text-sm text-slate-600">检查 UI 可用性与可访问性问题。</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Stars 3.9k</span>
+              <button class="rounded-full bg-primary px-3 py-1 text-xs text-white">试用</button>
+            </div>
+          </div>
+          <div class="glass rounded-2xl p-5 shadow-sm transition hover:shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-slate-50 px-2 py-1 text-xs text-slate-600">Claude</span>
+              <span class="text-xs text-slate-400">更新时间：10 天前</span>
+            </div>
+            <h3 class="mt-3 text-base font-semibold">企业知识库助理</h3>
+            <p class="mt-2 text-sm text-slate-600">对内知识检索与回答。</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Stars 2.7k</span>
+              <button class="rounded-full bg-primary px-3 py-1 text-xs text-white">试用</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center gap-2 pt-4 text-xs">
+          <button class="rounded-full border border-slate-200 bg-white px-3 py-1">上一页</button>
+          <button class="rounded-full bg-primary px-3 py-1 text-white">1</button>
+          <button class="rounded-full border border-slate-200 bg-white px-3 py-1">2</button>
+          <button class="rounded-full border border-slate-200 bg-white px-3 py-1">3</button>
+          <button class="rounded-full border border-slate-200 bg-white px-3 py-1">下一页</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
